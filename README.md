@@ -1,5 +1,7 @@
 # Netflix Content Analytics
 
+![Dashboard](netflix_dashboard.png)
+
 Python analysis of Netflix movies and TV shows to understand genre popularity, country-wise content, ratings and release trends.
 
 ## Business Questions
